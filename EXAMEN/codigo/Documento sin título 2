@@ -1,0 +1,27 @@
+ show databases;
+
+ use examen;
+
+ show tables;
+
+create table libreria(
+   id number generated always as identity not null,
+   ISBN varchar2(50) not null,
+   titulo varchar2(50) not null,
+   autor varchar2(50) not null,
+   fecha varchar2(50) not null,
+   editorial varchar2(50) not null,
+   categoria varchar2(50) not null,
+   precio number(10,2) not null,
+   stock number not null,
+   cliente varchar2(50) not null,
+   correo varchar2(150) not null,
+   direccion varchar2(150) not null,
+   telefono varchar2(150) not null,
+   metodo_pago varchar2(50) not null,
+   monto number(10,2) not null,
+   libreria_fk number not null,
+   primary key(id)
+);
+show tables;
+
